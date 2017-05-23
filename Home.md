@@ -1,6 +1,6 @@
 # **Tiles**
 A document detailing the specifics of tiles
-* is experimental (doesn't need to happen)
+
 ### **Attributes**
 **material: Material**
 This is a variable created for ease of tile creation, a material is a preset of attributes when set it will parse through the materials attributes and apply them to the tile.
@@ -12,7 +12,7 @@ This variable indicates whether a given tile will physically block movement
 Ex: the base floor tile will mark this as false
 
 
-***viewBlocking: bool**
+**viewBlocking: bool**
 Indicates whether the given tile block line of sight
 Ex: a concrete wall would mark this as true
 

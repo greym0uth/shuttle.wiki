@@ -13,9 +13,16 @@ Indicates whether the given tile block line of sight
 Ex: a concrete wall would mark this as true
 ### durability: integer
 If this is greater than -1 it will become breakable it acts as a tiles health
-### sounds = sounds
+### sounds: sounds
 This object will contain a list of several sounds the tile will make such as;
 Walking, moving, damaging, hitsound and other custom sounds.
+### spriteSheet: image
+when loading this in be sure to check dimensions are correct
+
+
+### animationRanges: array[{name: string; range: array[X, Y]}]
+This is an array to denotate the ranges for specific animations and their names
+### 
 ## **Interactions**
 ### interactions: array[String]
 If a given tile is marked interactable it will be given a array of interaction items to be populated by the dev ex: turnOn, turnOff, Unplug, etc
